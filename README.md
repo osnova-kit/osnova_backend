@@ -57,6 +57,26 @@ without losing your changes.
 | **osnova_backend** (this one) | API, business logic, data | Python 3.13 · FastAPI · SQLAlchemy · PostgreSQL · Celery · Redis |
 | [**osnova_frontend**](https://github.com/osnova-kit/osnova_frontend) | Web interface (SPA) | React 19 · TypeScript · Vite · Ant Design |
 
+## How it compares
+
+The table looks at what a project needs on day one, not at size. Star counts are rounded and
+change daily; the feature columns follow each project's README on 8 December 2026. Check the
+documentation before choosing: a dash means the feature is not documented, not that it is
+impossible to add.
+
+| | **Osnova** | [Full-Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template) | [FastAPI-template](https://github.com/s3rius/FastAPI-template) | [fastapi_production_template](https://github.com/zhanymkanov/fastapi_production_template) | [FastAPI Application Template](https://github.com/seapagan/fastapi-template) |
+|---|---|---|---|---|---|
+| Stars, December 2026 | 0 | 46k | 2.8k | 1.3k | 255 |
+| Web interface included | Yes | Yes | — | — | — |
+| Admin panel: roles, permissions, settings | Yes | Users only | — | — | Users and API keys |
+| Russian and English with SEO | Yes | — | — | — | — |
+| Forms and leads to email, Telegram, webhook | Yes | — | — | — | — |
+| Remove unused modules with one command | Yes | — | Chosen when generating | — | — |
+| Upgrade an existing project to a new release | Yes | — | — | — | — |
+| Docker, HTTPS, backups | All three | Docker, HTTPS | Docker, optional HTTPS | Docker | Docker |
+| End-to-end tests | Yes | Yes | Generated tests | — | Unit tests |
+| One codebase from a site without a database to replicas | Yes | — | — | — | — |
+
 ## Quick start
 
 Requirements: Docker with the Compose plugin, `git`, `make`, `python3`.
