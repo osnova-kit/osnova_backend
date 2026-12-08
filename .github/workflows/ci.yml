@@ -209,6 +209,13 @@ jobs:
         run: |
           make migrate
           make createroot ARGS="--email $ROOT_EMAIL --password=$ROOT_PASSWORD"
+          # The S3 gateway starts after the filer and accepts buckets earlier than requests
+          for attempt in $(seq 60); do
+            curl -sS -o /dev/null --max-time 2 http://localhost:8333/ && break
+            sleep 2
+          done
+          curl -sS -o /dev/null --max-time 2 http://localhost:8333/ \
+            || { echo "the S3 gateway did not start"; exit 1; }
           for attempt in $(seq 30); do
             $STACK exec -T seaweedfs sh -c 'echo "s3.bucket.create -name osnova" | weed shell' >/dev/null 2>&1
             $STACK exec -T seaweedfs sh -c 'echo s3.bucket.list | weed shell' 2>/dev/null | grep -q osnova && break
