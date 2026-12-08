@@ -7,3 +7,6 @@ services:
     command: ["server", "-s3", "-s3.config=/etc/seaweedfs/s3.json", "-dir=/data"]
     volumes:
       - ./.github/ci/s3.json:/etc/seaweedfs/s3.json:ro
+    ports:
+      # The workflow waits for the S3 gateway before it runs the checks
+      - "8333:8333"
