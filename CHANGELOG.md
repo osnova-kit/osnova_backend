@@ -6,8 +6,17 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-08
+
+A patch release with dependency updates.
+
 ### Added
 - A comparison with other FastAPI templates in the README.
+
+### Changed
+- Runtime and development dependencies updated, including FastAPI, Pydantic, SQLAlchemy,
+  Alembic, Uvicorn, Redis, httpx and Sentry.
+- The scalable CI job waits for the object storage gateway before it runs the checks.
 
 ## [1.0.0] - 2026-11-18
 
@@ -25,6 +34,3 @@ The first public release.
 - Docker Compose, HTTPS with Caddy, JSON logs, readiness checks, backups, optional Sentry and
   rate limits shared by replicas.
 - `make upgrade` to take new releases of the template.
-
-[Unreleased]: https://github.com/osnova-kit/osnova_backend/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/osnova-kit/osnova_backend/releases/tag/v1.0.0
