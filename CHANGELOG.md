@@ -6,6 +6,9 @@ All notable changes are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- A comparison with other FastAPI templates in the README.
+
 ## [1.0.0] - 2026-11-18
 
 The first public release.
