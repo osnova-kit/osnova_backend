@@ -1,8 +1,8 @@
 # Core: always installed (minimal profile)
-fastapi==0.165.0
+fastapi==0.170.4
 # Pinned: FastAPI accepts a range, and older releases have known vulnerabilities
-starlette==1.10.0
-uvicorn==0.55.0
-pydantic-settings==2.16.3
+starlette==1.11.2
+uvicorn==0.58.0
+pydantic-settings==2.16.4
 # Pinned: the version changes openapi.json (scripts/openapi.py)
 pydantic==2.14.4
